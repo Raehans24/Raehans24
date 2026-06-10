@@ -1,5 +1,10 @@
 # 💫 About Me:
-🔭 I’m currently working on<br>👯 I’m looking to collaborate on<br>🤝 I’m looking for help with<br>🌱 I’m currently learning<br>💬 Ask me about<br>⚡ Fun fact
+🔭 I’m currently working on web and data mining project (personal project)
+<br>👯 I’m looking to collaborate on data mining related repo
+<br>🤝 I’m looking for help with python, javascript, php, and css-tailwind
+<br>🌱 I’m currently learning python and html
+<br>💬 Ask me about roblox
+<br>⚡ Fun fact i like roblox, and my favorite game is Bee Swarm Simulator
 
 
 # 💻 Tech Stack:
